@@ -170,7 +170,7 @@
       "reason": "Ammonizione",
       "amount": 50,
       "date": "2026-10-11",
-      "status": "pending",
+      "status": "paid",
       "notes": "[Cattolica] Ammonizione per protesta, doppia perché mister"
     },
     {
@@ -226,7 +226,7 @@
       "reason": "Ammonizione",
       "amount": 25,
       "date": "2026-10-11",
-      "status": "pending",
+      "status": "paid",
       "notes": "[Cattolica] Protesta con l'arbitro per un fallo fischiato"
     },
     {
