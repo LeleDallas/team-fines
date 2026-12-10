@@ -124,6 +124,21 @@ function App() {
     setDirty(true);
   };
 
+  const removePlayer = (player: Player) => {
+    if (!confirm(`Rimuovere ${player.name} dalla rosa? Le multe già registrate resteranno nello storico.`)) {
+      return;
+    }
+
+    setPlayers((current) => current.filter((item) => item.name !== player.name));
+    setFoodDuties((current) =>
+      current.map((duty) => ({
+        ...duty,
+        playerNames: duty.playerNames.filter((name) => name !== player.name),
+      })),
+    );
+    setDirty(true);
+  };
+
   const saveChanges = async () => {
     if (!adminToken) {
       setAdminModalOpen(true);
@@ -269,7 +284,12 @@ function App() {
           )}
 
           {!loading && !error && page === "players" && (
-            <PlayersPage players={players} fines={fines} onAdd={() => setPlayerModalOpen(true)} />
+            <PlayersPage
+              players={players}
+              fines={fines}
+              onAdd={() => setPlayerModalOpen(true)}
+              onRemove={removePlayer}
+            />
           )}
 
           {!loading && !error && page === "calendar" && (

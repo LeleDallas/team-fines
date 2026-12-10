@@ -8,9 +8,10 @@ type Props = {
   players: Player[];
   fines: Fine[];
   onAdd: () => void;
+  onRemove: (player: Player) => void;
 };
 
-export function PlayersPage({ players, fines, onAdd }: Props) {
+export function PlayersPage({ players, fines, onAdd, onRemove }: Props) {
   return (
     <>
       <section className="page-heading">
@@ -29,9 +30,13 @@ export function PlayersPage({ players, fines, onAdd }: Props) {
       </section>
 
       <section className="players-grid">
-        {players.map((player) => (
-          <PlayerCard key={player.name} player={player} fines={fines} />
-        ))}
+        {players.length === 0 ? (
+          <p className="empty">Nessun giocatore in rosa. Aggiungine uno per iniziare.</p>
+        ) : (
+          players.map((player) => (
+            <PlayerCard key={player.name} player={player} fines={fines} onRemove={onRemove} />
+          ))
+        )}
       </section>
     </>
   );

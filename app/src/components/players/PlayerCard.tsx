@@ -1,4 +1,4 @@
-import { Cake, WalletCards } from "lucide-react";
+import { Cake, Trash2, WalletCards } from "lucide-react";
 
 import type { Fine, Player } from "../../types";
 
@@ -7,9 +7,10 @@ import { currency, initials } from "../../utils/formatting";
 type Props = {
   player: Player;
   fines: Fine[];
+  onRemove: (player: Player) => void;
 };
 
-export function PlayerCard({ player, fines }: Props) {
+export function PlayerCard({ player, fines, onRemove }: Props) {
   const owed = fines
     .filter((fine) => fine.playerName === player.name && fine.status === "pending")
     .reduce((total, fine) => total + fine.amount, 0);
@@ -20,6 +21,15 @@ export function PlayerCard({ player, fines }: Props) {
     <article className={`player-card${hasPendingFines ? " player-card--pending" : ""}`}>
       <div className="player-card-top">
         <div className="big-avatar">{initials(player.name)}</div>
+        <button
+          type="button"
+          className="icon-btn player-remove-btn"
+          title={`Rimuovi ${player.name}`}
+          aria-label={`Rimuovi ${player.name}`}
+          onClick={() => onRemove(player)}
+        >
+          <Trash2 size={16} />
+        </button>
       </div>
 
       <h3>{player.name}</h3>

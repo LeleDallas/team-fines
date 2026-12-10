@@ -1128,6 +1128,15 @@ h1 {
   justify-content: space-between;
 }
 
+.player-remove-btn {
+  color: #b42318;
+}
+
+.player-remove-btn:hover {
+  background: #fef3f2;
+  border-color: #fecdca;
+}
+
 .big-avatar {
   width: 55px;
   height: 55px;
