@@ -158,6 +158,30 @@
   ],
   "fines": [
     {
+      "playerName": "Gabanini Evian",
+      "reason": "Assenza post partita",
+      "amount": 5,
+      "date": "2026-12-06",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "playerName": "Mariotti Enrico",
+      "reason": "Assenza post partita",
+      "amount": 5,
+      "date": "2026-12-06",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "playerName": "Brighi Nicholas",
+      "reason": "Ammonizione",
+      "amount": 25,
+      "date": "2026-12-06",
+      "status": "pending",
+      "notes": "[Verucchio] Calcia via il pallone dopo un fallo di gioco"
+    },
+    {
       "playerName": "Montesi Marcello",
       "reason": "Espulsione",
       "amount": 100,
