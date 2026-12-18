@@ -153,6 +153,14 @@
   ],
   "fines": [
     {
+      "playerName": "Dall'Ara Emanuele",
+      "reason": "Tombola",
+      "amount": 40,
+      "date": "2026-12-18",
+      "status": "paid",
+      "notes": "Soldi raccolti cartelle aggiuntive"
+    },
+    {
       "playerName": "Mazzoli Lucio",
       "reason": "Tombola",
       "amount": 10,
