@@ -153,6 +153,14 @@
   ],
   "fines": [
     {
+      "playerName": "Giordani Luca",
+      "reason": "Ammonizione",
+      "amount": 25,
+      "date": "2026-12-06",
+      "status": "paid",
+      "notes": "[Superga] proteste"
+    },
+    {
       "playerName": "Pianezzola Matteo",
       "reason": "Fumo in area tecnica",
       "amount": 5,
