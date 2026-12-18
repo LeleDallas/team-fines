@@ -153,6 +153,14 @@
   ],
   "fines": [
     {
+      "playerName": "Mazzoli Lucio",
+      "reason": "Tombola",
+      "amount": 7,
+      "date": "2026-12-18",
+      "status": "pending",
+      "notes": "Tombola"
+    },
+    {
       "playerName": "Giordani Luca",
       "reason": "Ammonizione",
       "amount": 50,
