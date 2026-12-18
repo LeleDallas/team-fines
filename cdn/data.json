@@ -197,7 +197,7 @@
       "reason": "Ammonizione",
       "amount": 25,
       "date": "2026-12-06",
-      "status": "pending",
+      "status": "paid",
       "notes": "[Verucchio] Calcia via il pallone dopo un fallo di gioco"
     },
     {
@@ -261,7 +261,7 @@
       "reason": "Ritardo partite",
       "amount": 25,
       "date": "2026-10-11",
-      "status": "pending",
+      "status": "paid",
       "notes": "[Cattolica] Ritardo al ritrovo di qualche minuto"
     },
     {
