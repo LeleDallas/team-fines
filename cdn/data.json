@@ -157,7 +157,7 @@
       "reason": "Fumo in area tecnica",
       "amount": 5,
       "date": "2026-12-01",
-      "status": "pending",
+      "status": "paid",
       "notes": ""
     },
     {
@@ -165,7 +165,7 @@
       "reason": "Fumo in area tecnica",
       "amount": 5,
       "date": "2026-11-10",
-      "status": "pending",
+      "status": "paid",
       "notes": ""
     },
     {
@@ -173,7 +173,7 @@
       "reason": "Assenza post partita",
       "amount": 5,
       "date": "2026-12-06",
-      "status": "pending",
+      "status": "paid",
       "notes": ""
     },
     {
@@ -181,7 +181,7 @@
       "reason": "Assenza post partita",
       "amount": 5,
       "date": "2026-12-06",
-      "status": "pending",
+      "status": "paid",
       "notes": ""
     },
     {
@@ -245,7 +245,7 @@
       "reason": "Mancato rispetto delle regole",
       "amount": 5,
       "date": "2026-09-30",
-      "status": "pending",
+      "status": "paid",
       "notes": "Consuma il cibo prima dell'arrivo di tutta la squadra nello spogliatoio"
     },
     {
